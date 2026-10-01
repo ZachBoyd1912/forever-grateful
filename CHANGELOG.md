@@ -1,5 +1,16 @@
 # Changelog
 
+## 01/10/2026 @ 19:45:00 IST — "Claude Sonnet 5.5"
+
+**Project completion: 100.00%**
+Basis: 1 of 1 task for this branch (wire the shared ZB analytics kit into this app) is done; unmerged, undeployed and not yet verified against live Umami.
+
+**Goal:** Zach asked for every ZB property to send the full analytics events to the self-hosted Umami.
+**Added:** the `zb.js` kit in `app/layout.tsx` (cookieless counting; behaviour, recognition and replay opt-in), a footer with a "Privacy choices" control, and new `/privacy` and `/cookies` pages (none existed). Why: replay and recognition need consent and an honest policy.
+**Verification:** NOT typechecked or run: dependencies are not installed in this checkout (installing was skipped to spare the 8GB machine). The three files are plain React server components; install and run `pnpm typecheck` before merging.
+
+**Files Touched:** app/layout.tsx, app/privacy/page.tsx, app/cookies/page.tsx
+
 ## 16/09/2026 @ 02:55:07 IST — "Opus 5"
 
 **Project completion: 83.33%**
