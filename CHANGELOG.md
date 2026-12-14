@@ -1,5 +1,20 @@
 # Changelog
 
+## 14/12/2026 @ 06:40:49 IST - "SubQ Savant 1.4 Free"
+
+**Project completion: 100.00%**
+Basis (docs-pass figure, not a product metric): 8 of 8 documentation items in the restructure brief are resolved. The product checklist in `docs/superpowers/plans/2026-09-11-mascot-studio.md` is stale (every box unticked), so no reliable product percentage is claimed; real desktop/mobile browser inspection remains open and the analytics branch is still unverified.
+
+**Goal:** Bring the docs to the common project standard so a newcomer can understand, run and verify the mascot studio without reading the code first.
+
+**Added:** `docs/README.md` (reading-order index with a mermaid map), `AGENTS.md` (test commands and docs rules) and `LICENSE` (proprietary, all rights reserved for Forever Grateful). Cause: the repository only had a short README and a changelog. Verification: links and file tree checked by hand.
+
+**Changed:** `README.md` restructured with a status line, audience, mermaid overview, real quick-start commands, repo map, architecture diagram (mascot creation -> scene -> motion policy), testing notes, docs link and licence line. Cause: the old README was a bare run/structure list. Fixes: the "8GB Mac" build warning is now generic ("low-spec machine"); `/privacy`, `/cookies` and the footer privacy-choices control now appear in the structure; the 01/10/2026 analytics branch is flagged unverified and unmerged; one line now explains `IMG_0533.HEIC` (original print) and `photo.jpeg` (older empty placeholder).
+
+**Verification:** Documentation only - no source, config or tests changed, so no typecheck, lint, test or build was run (and never a production build on this low-spec machine). Content checked against the file tree, `package.json` scripts, `CHANGELOG.md` and the implementation plan.
+
+**Files Touched:** `README.md`, `docs/README.md`, `AGENTS.md`, `LICENSE`, `CHANGELOG.md`
+
 ## 01/10/2026 @ 19:45:00 IST — "Claude Sonnet 5.5"
 
 **Project completion: 100.00%**
